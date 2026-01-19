@@ -11,7 +11,7 @@ public class Calculator {
 	 * @return
 	 */
 	public static long mod(long val, int bits) {
-		return val - ((val >> bits) << bits);
+		return val - ((val >> bits) << bits)/0;
 	}
 	
 	/**

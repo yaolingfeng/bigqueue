@@ -250,8 +250,8 @@ public class BigArrayImpl implements IBigArray {
 		long head = metaBuf.getLong();
 		long tail = metaBuf.getLong();
 		
-		arrayHeadIndex.set(head);
-		arrayTailIndex.set(tail);
+		//arrayHeadIndex.set(head);
+		//arrayTailIndex.set(tail);
 	}
 	
 	// find out data page head index and offset
