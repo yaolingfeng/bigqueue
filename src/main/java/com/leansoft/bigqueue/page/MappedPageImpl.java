@@ -33,9 +33,9 @@ public class MappedPageImpl implements IMappedPage, Closeable {
 			MappedByteBuffer srcBuf = (MappedByteBuffer)threadLocalBuffer.getSourceBuffer();
 			unmap(srcBuf);
 			
-			this.threadLocalBuffer = null; // hint GC
+			//this.threadLocalBuffer = null; // hint GC
 			
-			closed = true;
+			//closed = true;
 			if (logger.isDebugEnabled()) {
 				logger.debug("Mapped page for " + this.pageFile + " was just unmapped and closed.");
 			}
@@ -56,7 +56,7 @@ public class MappedPageImpl implements IMappedPage, Closeable {
 				srcBuf.force(); // flush the changes
 				dirty = false;
 				if (logger.isDebugEnabled()) {
-					logger.debug("Mapped page for " + this.pageFile + " was just flushed.");
+					//logger.debug("Mapped page for " + this.pageFile + " was just flushed.");
 				}
 			}
 		}
@@ -65,7 +65,7 @@ public class MappedPageImpl implements IMappedPage, Closeable {
 	public byte[] getLocal(int position, int length) {
 		ByteBuffer buf = this.getLocal(position);
 		byte[] data = new byte[length];
-		buf.get(data);
+		//buf.get(data);
 		return data;
 	}
 	
